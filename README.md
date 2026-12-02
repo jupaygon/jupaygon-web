@@ -46,4 +46,4 @@ cover:
 
 **Juanjo Payá** — Senior Software Engineer · [GitHub](https://github.com/jupaygon) · [X](https://x.com/jupaygon)
 
-AI-assisted development with [Jarvis](https://github.com/jarvis-aidev) as collaborator.
+AI-assisted development with Jarvis as collaborator.
