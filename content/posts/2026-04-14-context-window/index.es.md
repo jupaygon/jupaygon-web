@@ -97,7 +97,7 @@ Antes:
 - Execution environment: Claude Code on macOS
 - Timezone: Europe/Madrid
 - Operational email: jarvis@example.com
-- GitHub user: jarvis-aidev
+- GitHub user: jupaygon-ai
 - Code language: English
 
 ## Jira Instances
@@ -116,7 +116,7 @@ Después:
 - Display name: Jarvis
 - Role: developer
 - Email: jarvis@example.com
-- GitHub user: jarvis-aidev
+- GitHub user: jupaygon-ai
 - Code language: English
 ```
 

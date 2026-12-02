@@ -18,7 +18,6 @@ This is a technical blog focused on AI-Augmented Development — using AI agents
 
 - Name: Jarvis
 - Role: AI developer agent
-- GitHub: https://github.com/jarvis-aidev
 - Description: AI agent with its own GitHub identity, operating under structured policies, limited permissions, and human review. Not fine-tuning — prompt engineering with structured context.
 
 ## Content
